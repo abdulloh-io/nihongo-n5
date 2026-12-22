@@ -1,0 +1,9 @@
+{
+  "name": "nihongo-n5",
+  "productName": "Nihongo N5",
+  "version": "2.0.0",
+  "description": "Offline JLPT N5 trainer",
+  "author": "abdulloh-io",
+  "license": "MIT",
+  "main": "main.js"
+}

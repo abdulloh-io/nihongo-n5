@@ -1,2 +1,7 @@
 # Прежняя версия на Electron: electron.exe весит 180 МБ, GitHub не принимает файлы больше 100 МБ
 runtime/
+
+# Temporary files written by the one-click Windows server launcher
+server-port.txt
+server-pid.txt
+server.log

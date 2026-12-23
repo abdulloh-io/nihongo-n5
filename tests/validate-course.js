@@ -14,6 +14,11 @@ const source = sandbox.window.N5_COURSE_V2;
 const depth = sandbox.window.N5_GRAMMAR_DEPTH;
 const exam = sandbox.window.N5_TESTS;
 const fail = [];
+const i18nContext = { window: { N5_TR: {} }, localStorage: { getItem: () => null }, Set };
+vm.runInNewContext(fs.readFileSync(path.join(root, 'content/i18n.js'), 'utf8'), i18nContext, { filename: 'content/i18n.js' });
+if (i18nContext.window.N5_I18N.L({ eng: 'English title', uzb: 'Uzbek title', rus: 'Russian title' }) !== 'English title') fail.push('i18n must resolve object-based grammar titles and leads.');
+i18nContext.window.N5_I18N.setLang('uzb');
+if (i18nContext.window.N5_I18N.L({ eng: 'English title', uzb: 'Uzbek title', rus: 'Russian title' }) !== 'Uzbek title') fail.push('i18n must switch object-based grammar titles to Uzbek.');
 if (Object.keys(depth || {}).length !== 25) fail.push(`Expected 25 detailed grammar guides; got ${Object.keys(depth || {}).length}.`);
 if (!exam || exam.questions.length !== 200) fail.push('Mock exam bank should contain 200 items.');
 if (exam) {

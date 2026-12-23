@@ -17,6 +17,11 @@ var LOCALES = {"eng":{"navHome":"Home","navVocab":"Vocabulary","navKanji":"Kanji
     return String(text).replace(/\{([\w]+)\}/g, (all, name) => vars && vars[name] !== undefined ? vars[name] : all);
   }
   function L(text) {
+    if (text === null || text === undefined) return text;
+    if (typeof text === 'object') {
+      const localized = text[current] || text[codes[current]] || text.eng || text.uzb || text.rus;
+      return localized === undefined ? text : localized;
+    }
     if (typeof text !== 'string' || current === 'uzb') return text;
     const row = window.N5_TR && window.N5_TR[text];
     return row && row[codes[current]] || text;

@@ -1,0 +1,33 @@
+Nihongo N5: licence of the learning content
+
+Copyright (c) 2026 abdulloh-io
+
+These parts are licensed under the Creative Commons Attribution 4.0
+International Licence (CC BY 4.0):
+
+The grammar curriculum is independently written and follows a broad beginner
+lesson progression inspired by Minna no Nihongo Shokyu I, Second Edition. This
+project is not affiliated with or endorsed by 3A Corporation or its publisher.
+No textbook scans or verbatim textbook exercises, explanations, dialogue, or
+audio are included.
+
+  - explanations, examples, dialogues, texts and exercises;
+  - meanings of words and kanji in Uzbek, English and Russian;
+  - the question bank of the test;
+  - the original vector course-cover illustration in `assets/book-cover.svg`.
+
+You may copy, share and change them, also commercially, if you name the author
+(abdulloh-io), link to the licence and say what you changed.
+
+  https://creativecommons.org/licenses/by/4.0/
+  Full text: licenses/CC-BY-4.0.txt
+
+This licence does NOT cover:
+
+  - the on and kun readings and the stroke counts of the kanji
+    (KANJIDIC2, CC BY-SA 4.0);
+  - the pictures of the boy (Irasutoya, copyright Takashi Mifune);
+  - the fonts (SIL Open Font License 1.1);
+  - the recordings (synthetic speech, Microsoft Edge voices).
+
+See THIRD-PARTY-NOTICES.md.

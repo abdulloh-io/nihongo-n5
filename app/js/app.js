@@ -4,8 +4,8 @@
   const U = window.N5UI, A = window.N5Audio, P = window.N5Practice, I = window.N5_I18N;
   const { h } = U;
   const t = (k, v) => I.t(k, v);
-  const VIEWS = { home: window.N5HomeView, vocab: window.N5VocabView, kana: window.N5KanaView, kanji: window.N5KanjiView, grammar: window.N5GrammarView, test: window.N5TestView, about: window.N5AboutView, anime: window.N5AnimeView };
-  const NAV = { home: 'navHome', vocab: 'navVocab', kana: 'navKana', kanji: 'navKanji', grammar: 'navGrammar', test: 'navTest', about: 'navAbout', anime: 'navAnime' };
+  const VIEWS = { home: window.N5HomeView, vocab: window.N5VocabView, kana: window.N5KanaView, kanji: window.N5KanjiView, grammar: window.N5GrammarView, test: window.N5TestView, about: window.N5AboutView, download: window.N5DownloadView, anime: window.N5AnimeView };
+  const NAV = { home: 'navHome', vocab: 'navVocab', kana: 'navKana', kanji: 'navKanji', grammar: 'navGrammar', test: 'navTest', about: 'navAbout', download: 'navDownload', anime: 'navAnime' };
   const HTML_LANG = { eng: 'en', uzb: 'uz', rus: 'ru' };
   const $ = (id) => document.getElementById(id);
   let cur = { view: 'home', params: {} };

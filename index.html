@@ -2,8 +2,39 @@
 <html lang="en" class="notranslate" translate="no" data-theme="light" data-furi="on">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' data: blob: file:; media-src 'self' data: blob: file:; font-src 'self' data: file:; connect-src 'none'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' data: blob: file:; media-src 'self' data: blob: file:; font-src 'self' data: file:; connect-src 'none'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nihongo N5: free Japanese beginner course with 1,038 words, 300 kanji, 25 lessons, practice tests and listening. Official project site and source repository by abdulloh-io.">
+<meta name="author" content="abdulloh-io">
+<meta name="application-name" content="Nihongo N5">
+<meta name="application-url" content="https://abdulloh-io.github.io/nihongo-n5/">
+<link rel="canonical" href="https://abdulloh-io.github.io/nihongo-n5/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nihongo N5">
+<meta property="og:title" content="Nihongo N5 — Japanese beginner course & JLPT N5 practice">
+<meta property="og:description" content="Official GitHub Pages project by abdulloh-io. Study kana, vocabulary, kanji, grammar, listening and practice tests.">
+<meta property="og:url" content="https://abdulloh-io.github.io/nihongo-n5/">
+<meta property="og:image" content="https://abdulloh-io.github.io/nihongo-n5/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Nihongo N5 — official project">
+<meta name="twitter:description" content="Japanese beginner course and JLPT N5 practice by abdulloh-io.">
+<meta name="twitter:image" content="https://abdulloh-io.github.io/nihongo-n5/assets/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Nihongo N5",
+  "url": "https://abdulloh-io.github.io/nihongo-n5/",
+  "mainEntityOfPage": "https://abdulloh-io.github.io/nihongo-n5/",
+  "author": { "@type": "Person", "name": "abdulloh-io", "url": "https://github.com/abdulloh-io" },
+  "codeRepository": "https://github.com/abdulloh-io/nihongo-n5",
+  "sameAs": ["https://abdulloh-io.github.io/nihongo-n5/", "https://github.com/abdulloh-io/nihongo-n5", "https://github.com/abdulloh-io"],
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Modern web browser",
+  "inLanguage": ["en", "uz", "ru"],
+  "description": "The official Nihongo N5 Japanese beginner course and JLPT N5 practice website by abdulloh-io."
+}
+</script>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
@@ -13,7 +44,7 @@
 <link rel="icon" type="image/png" href="assets/icon.png">
 <!-- Without the other files (page opened inside the ZIP window) only #unpack is visible; main.css reverses this. -->
 <style>#sidebar, #main { display: none; } #unpack { max-width: 36em; margin: 3em auto; padding: 0 1em; font: 18px/1.5 system-ui, sans-serif; }</style>
-<link rel="stylesheet" href="app/css/main.css?v=20261223-10">
+<link rel="stylesheet" href="app/css/main.css?v=20261224-2">
 </head>
 <body>
 <div id="unpack">
@@ -31,6 +62,7 @@
     <button type="button" class="nav-btn" data-view="grammar" data-testid="nav-grammar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12.500h5"/></svg><span></span></button>
     <button type="button" class="nav-btn" data-view="anime" data-testid="nav-anime"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 10h.01M16 10h.01M8 15c2 2 6 2 8 0"/></svg><span>Anime</span></button>
     <button type="button" class="nav-btn" data-view="test" data-testid="nav-test"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h12v17H6zM9 8h6M9 12h6"/><path d="m9 16 1.500 1.500L14 14.500"/></svg><span></span></button>
+    <button type="button" class="nav-btn" data-view="download" data-testid="nav-download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg><span></span></button>
     <button type="button" class="nav-btn" data-view="about" data-testid="nav-about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 11v5.500M12 7.500v.6"/></svg><span></span></button>
   </nav>
   <div class="side-foot">
@@ -55,27 +87,28 @@
 </main>
 <div id="layer"></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="content/vocab.js?v=20261223-10"></script>
-<script src="content/kanji.js?v=20261223-10"></script>
-<script src="content/grammar.js?v=20261223-10"></script>
-<script src="content/course-v2.js?v=20261223-10"></script>
-<script src="content/course-builder.js?v=20261223-10"></script>
-<script src="content/grammar-depth.js?v=20261223-10"></script>
-<script src="content/tests.js?v=20261223-10"></script>
-<script src="content/i18n-data.js?v=20261223-10"></script>
-<script src="content/i18n.js?v=20261223-10"></script>
-<script src="app/js/ui.js?v=20261223-10"></script>
-<script src="app/js/audio.js?v=20261223-10"></script>
-<script src="app/js/practice.js?v=20261223-10"></script>
-<script src="app/js/home.js?v=20261223-10"></script>
-<script src="app/js/vocab.js?v=20261223-10"></script>
-<script src="app/js/kanji.js?v=20261223-10"></script>
-<script src="app/js/kana.js?v=20261223-10"></script>
-<script src="app/js/grammar.js?v=20261223-10"></script>
-<script src="app/js/test.js?v=20261223-10"></script>
-<script src="app/js/about.js?v=20261223-10"></script>
-<script src="content/anime-data.js?v=20261223-10"></script>
-<script src="app/js/extras.js?v=20261223-10"></script>
-<script src="app/js/app.js?v=20261223-10"></script>
+<script src="content/vocab.js?v=20261224-2"></script>
+<script src="content/kanji.js?v=20261224-2"></script>
+<script src="content/grammar.js?v=20261224-2"></script>
+<script src="content/course-v2.js?v=20261224-2"></script>
+<script src="content/course-builder.js?v=20261224-2"></script>
+<script src="content/grammar-depth.js?v=20261224-2"></script>
+<script src="content/tests.js?v=20261224-2"></script>
+<script src="content/i18n-data.js?v=20261224-2"></script>
+<script src="content/i18n.js?v=20261224-2"></script>
+<script src="app/js/ui.js?v=20261224-2"></script>
+<script src="app/js/audio.js?v=20261224-2"></script>
+<script src="app/js/practice.js?v=20261224-2"></script>
+<script src="app/js/home.js?v=20261224-2"></script>
+<script src="app/js/vocab.js?v=20261224-2"></script>
+<script src="app/js/kanji.js?v=20261224-2"></script>
+<script src="app/js/kana.js?v=20261224-2"></script>
+<script src="app/js/grammar.js?v=20261224-2"></script>
+<script src="app/js/test.js?v=20261224-2"></script>
+<script src="app/js/about.js?v=20261224-2"></script>
+<script src="app/js/download.js?v=20261224-3"></script>
+<script src="content/anime-data.js?v=20261224-2"></script>
+<script src="app/js/extras.js?v=20261224-2"></script>
+<script src="app/js/app.js?v=20261224-2"></script>
 </body>
 </html>

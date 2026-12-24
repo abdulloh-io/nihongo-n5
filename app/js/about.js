@@ -10,6 +10,7 @@
   function render(host) {
     host.append(window.N5App.head('navAbout', 'aboutLead'),
       h('section', { class: 'panel prose' }, h('div', { class: 'about-top' }, h('div', null, h('h2', null, t('howTitle')), h('ul', { class: 'how' }, t('howList').map((x) => h('li', null, x)))), U.art('listen', 'mid'))),
+      h('section', { class: 'panel prose', tid: 'author-profile' }, h('p', null, 'Author: ', link('https://github.com/abdulloh-io', 'abdulloh-io — GitHub profile'))),
       h('section', { class: 'panel prose' }, h('h2', null, t('dataTitle')), h('p', null, t('dataText')), h('div', { class: 'row' }, U.btn(t('progress'), { class: 'btn', tid: 'about-progress', on: { click: window.N5App.openProgress } }))),
       h('section', { class: 'panel prose', tid: 'licenses' }, h('h2', null, t('licTitle')),
         item(t('licCode'), t('licCodeText')),
